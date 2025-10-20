@@ -1,0 +1,33 @@
+<div class="main-content">
+    <mat-card class="welcome-card">
+        <mat-card-header>
+            <mat-card-title-group>
+                <mat-card-title>Bienvenue au projet Carnet d'adresses de Teranga Tech Renforcement !</mat-card-title>
+                <mat-card-subtitle>avec Angular</mat-card-subtitle>
+            </mat-card-title-group>
+        </mat-card-header>
+        <mat-card-content>
+            <p>Cette application Angular vous permet de gérer facilement vos contacts : vous pouvez ajouter, modifier ou supprimer 
+                des contacts avec leur prénom, nom, numéro de téléphone et adresse.</p>
+            <p>Nous utilisons Angular Material pour styliser tous les composants, tels que les tableaux, dialogues, cartes, champs 
+                de formulaire, boutons, barre latérale et barre d’outils, afin d’offrir une interface moderne et intuitive.</p>
+            <p>Les Reactive Forms assurent une gestion efficace des formulaires et une validation des données, pour une expérience utilisateur fluide et sans erreurs.
+                L’application est entièrement responsive, s’adaptant parfaitement aux ordinateurs, tablettes et smartphones, 
+                pour que vous puissiez accéder à vos contacts où que vous soyez.</p>
+        </mat-card-content>
+
+        <mat-accordion>
+            <mat-expansion-panel (opened)="panelOpenState = true" (closed)="panelOpenState = false">
+                <mat-expansion-panel-header>
+                    <mat-panel-title>
+                        Today's Date
+                    </mat-panel-title>
+                    <mat-panel-description>
+                        Click to {{panelOpenState ? 'close' : 'open'}}
+                    </mat-panel-description>
+                </mat-expansion-panel-header>
+                <p id="date"><b>Date: </b> {{todayDate}}</p>
+            </mat-expansion-panel>
+        </mat-accordion>
+    </mat-card>
+</div>

@@ -1,0 +1,39 @@
+<div class="allContent">
+    <mat-card>
+        <mat-card-header>
+            <mat-card-title>Nouveau Contact</mat-card-title>
+            <mat-card-subtitle>Remplissez tous les champs</mat-card-subtitle>
+        </mat-card-header>
+        <form [formGroup]="newContactForm">
+
+            <div class="formFields">
+
+                <mat-form-field class="full-width">
+                    <mat-label>Prenom</mat-label>
+                    <input matInput formControlName="firstName">
+                </mat-form-field>
+
+                <mat-form-field class="full-width">
+                    <mat-label>Nom</mat-label>
+                    <input matInput formControlName="lastName">
+                </mat-form-field>
+
+                <mat-form-field class="full-width">
+                    <mat-label>Numero</mat-label>
+                    <input matInput formControlName="phone">
+                </mat-form-field>
+
+                <mat-form-field class="full-width">
+                    <mat-label>Address</mat-label>
+                    <input matInput formControlName="address">
+                </mat-form-field>
+            </div>
+
+            <mat-card-actions>
+                <button class="actionButtons" mat-raised-button>Annuler</button>
+                <button type="button" class="actionButtons" mat-raised-button [disabled]="!newContactForm.valid"
+                    (click)="createNewContact()" color="primary">Creer</button>
+            </mat-card-actions>
+        </form>
+    </mat-card>
+</div>
